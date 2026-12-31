@@ -1,0 +1,1 @@
+{"name":"pawledger","version":"0.1.0","description":"Small, dependency-free money helpers for independent creators and freelancers.","type":"module","main":"src/index.js","exports":{".":"./src/index.js"},"scripts":{"test":"node --test"},"keywords":["creator-economy","freelancer","invoice","payout","philippines"],"license":"MIT","engines":{"node":">=18"}}
